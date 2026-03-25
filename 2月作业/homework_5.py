@@ -31,7 +31,6 @@ class Distanse:
         meters2 = self.to_meters(other.value,other.unit)
 
         total_meters = meters1 + meters2
-
         new_value = self.from_m(total_meters,self.unit)
         return Distanse(new_value,self.unit)
 
