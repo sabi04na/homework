@@ -59,4 +59,3 @@ print("---")
 c2.occupation = "mechanic"
 print(f"Новая профессия Alex: {c2.occupation}")
 
-
