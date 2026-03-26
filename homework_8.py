@@ -19,9 +19,6 @@ def get_books_by_author(author):
 
     return books
 
-# def show_books_by_author(author):
-#     books = get_books_by_author(author)
-
 if __name__ == '__main__':
     books = get_books_by_author("Роберт Кийосаки")
     print(books)
